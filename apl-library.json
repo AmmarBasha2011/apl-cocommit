@@ -1,0 +1,20 @@
+{
+  "name": "cocommit",
+  "package": "cocommit",
+  "version": "1.0.0",
+  "title": "مكتبة cocommit للغة APL",
+  "description": "مكتبة cocommit للغة APL. كلمات عربية للغة APL تلف حزمة cocommit.",
+  "entry": "cocommit_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cocommit"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cocommit"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cocommit"
+}
