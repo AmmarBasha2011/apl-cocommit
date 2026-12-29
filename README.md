@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة cocommit للغة APL
 
 مكتبة cocommit للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cocommit`.
